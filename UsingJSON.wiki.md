@@ -4,7 +4,7 @@ JSON is useful, sometimes.  Here's how you can pull it out of the result, if you
 
 
 # Details
-```
+```java
 AzureSearchWebQuery aq = new AzureSearchWebQuery();
 aq.setAppid(AzureAppid.AZURE_APPID);
 aq.setFormat(AZURESEARCH_FORMAT.JSON);
