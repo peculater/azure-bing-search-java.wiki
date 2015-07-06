@@ -5,7 +5,7 @@ For performance and Android compatibility reasons, we don't buffer the HTTP resp
 If you want to see the raw result, do something like this
 
 # Details
-```
+```java
 AzureSearchWebQuery aq = new AzureSearchWebQuery();
 aq.setAppid(AzureAppid.AZURE_APPID);
 aq.setQuery("Oklahoma Sooners");
