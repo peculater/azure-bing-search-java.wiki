@@ -4,7 +4,7 @@ azure-bing-search-java contains a set of static date utilities to deal with the 
 
 # Details
 
-```
+```java
             //Populate an AzureSearchNewsResult anr above
 
             try {
