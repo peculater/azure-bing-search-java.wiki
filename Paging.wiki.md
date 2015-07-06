@@ -1,5 +1,5 @@
 
-```
+```java
 
 public void init(){
      AzureSearchNewsQuery aq = new AzureSearchNewsQuery();
