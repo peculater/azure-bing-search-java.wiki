@@ -7,7 +7,7 @@ Requires v0.9.0 or higher.
 
 # Code
 
-```
+```java
 AzureSearchCompositeQuery aq = new AzureSearchCompositeQuery();
 aq.setAppid(AzureAppid.AZURE_APPID);
 aq.setQuery("Oklahoma Sooners");
