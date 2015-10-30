@@ -11,7 +11,7 @@ Use the `mvn install:install-file` command to install the jar, then include it w
 <dependency>
     	<groupId>net.billylieurance.azuresearch</groupId>
     	<artifactId>azure-bing-search-java</artifactId>
-    	<version>0.12.0</version>
+    	<version>0.13.0</version>
 </dependency>
 ```
 
@@ -56,7 +56,7 @@ Then just the jar you'd like.
 <dependency>
     	<groupId>net.billylieurance.azuresearch</groupId>
     	<artifactId>azure-bing-search-java</artifactId>
-    	<version>0.12.0</version>
+    	<version>0.13.0</version>
 </dependency>
 ```
 
